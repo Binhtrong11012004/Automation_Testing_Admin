@@ -1,0 +1,519 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CNPM\\CNPM\\CNPM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|d:\\cnpm\\cnpm\\cnpm\\bandongho\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\areas\\admin\\models\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\areas\\admin\\models\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\areas\\admin\\views\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\areas\\admin\\views\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\areas\\admin\\models\\productcategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\areas\\admin\\models\\productcategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\controllers\\defaultcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\controllers\\defaultcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\controllers\\cusinfocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\controllers\\cusinfocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\areas\\admin\\models\\productcategoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\areas\\admin\\models\\productcategoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\areas\\admin\\models\\productbrandservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\areas\\admin\\models\\productbrandservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\areas\\admin\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\areas\\admin\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\areas\\admin\\models\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\areas\\admin\\models\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\areas\\admin\\models\\doanhthuservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\areas\\admin\\models\\doanhthuservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\areas\\admin\\adminarearegistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\areas\\admin\\adminarearegistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\areas\\admin\\controllers\\vouchercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\areas\\admin\\controllers\\vouchercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\areas\\admin\\models\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\areas\\admin\\models\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\areas\\admin\\models\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\areas\\admin\\models\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\areas\\admin\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\areas\\admin\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\views\\cusinfo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\views\\cusinfo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\models\\service\\orderhistoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\models\\service\\orderhistoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\views\\cart\\successview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\views\\cart\\successview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\views\\cusinfo\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\views\\cusinfo\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\views\\orderhistory\\orderhistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\views\\orderhistory\\orderhistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\controllers\\orderhistorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\controllers\\orderhistorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\models\\viewmodel\\orderhistoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\models\\viewmodel\\orderhistoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|D:\\CNPM\\CNPM\\CNPM\\bandongho\\models\\models\\paypalconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3F8E30-BE46-4447-A660-BD89E8989637}|BanDongHo\\BanDongHo.csproj|solutionrelative:bandongho\\models\\models\\paypalconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 206,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "BanDongHo\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "BanDongHo\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-27T03:53:01.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "BanDongHo\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "BanDongHo\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-23T14:40:01.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "BanDongHo\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "BanDongHo\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-23T14:39:42.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductCategoryService.cs",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Models\\ProductCategoryService.cs",
+              "RelativeDocumentMoniker": "BanDongHo\\Areas\\Admin\\Models\\ProductCategoryService.cs",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Models\\ProductCategoryService.cs",
+              "RelativeToolTip": "BanDongHo\\Areas\\Admin\\Models\\ProductCategoryService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-13T08:52:30.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DefaultController.cs",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Controllers\\DefaultController.cs",
+              "RelativeDocumentMoniker": "BanDongHo\\Controllers\\DefaultController.cs",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Controllers\\DefaultController.cs",
+              "RelativeToolTip": "BanDongHo\\Controllers\\DefaultController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-13T08:52:01.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CusInfoController.cs",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Controllers\\CusInfoController.cs",
+              "RelativeDocumentMoniker": "BanDongHo\\Controllers\\CusInfoController.cs",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Controllers\\CusInfoController.cs",
+              "RelativeToolTip": "BanDongHo\\Controllers\\CusInfoController.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-13T08:51:57.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "BanDongHo\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "BanDongHo\\Controllers\\AccountController.cs",
+              "ViewState": "AQIAAGwAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-13T08:51:19.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductCategoryViewModel.cs",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Models\\ProductCategoryViewModel.cs",
+              "RelativeDocumentMoniker": "BanDongHo\\Areas\\Admin\\Models\\ProductCategoryViewModel.cs",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Models\\ProductCategoryViewModel.cs",
+              "RelativeToolTip": "BanDongHo\\Areas\\Admin\\Models\\ProductCategoryViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-13T08:51:10.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductBrandService.cs",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Models\\ProductBrandService.cs",
+              "RelativeDocumentMoniker": "BanDongHo\\Areas\\Admin\\Models\\ProductBrandService.cs",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Models\\ProductBrandService.cs",
+              "RelativeToolTip": "BanDongHo\\Areas\\Admin\\Models\\ProductBrandService.cs",
+              "ViewState": "AQIAADMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-13T08:51:01.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Models\\OrderService.cs",
+              "RelativeDocumentMoniker": "BanDongHo\\Areas\\Admin\\Models\\OrderService.cs",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Models\\OrderService.cs",
+              "RelativeToolTip": "BanDongHo\\Areas\\Admin\\Models\\OrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-13T08:50:53.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Models\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "BanDongHo\\Areas\\Admin\\Models\\LoginViewModel.cs",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Models\\LoginViewModel.cs",
+              "RelativeToolTip": "BanDongHo\\Areas\\Admin\\Models\\LoginViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-13T08:50:50.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "BanDongHo\\Controllers\\CartController.cs",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Controllers\\CartController.cs",
+              "RelativeToolTip": "BanDongHo\\Controllers\\CartController.cs",
+              "ViewState": "AQIAAJcAAAAAAAAAAAAUwMkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T09:11:18.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginService.cs",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Models\\LoginService.cs",
+              "RelativeDocumentMoniker": "BanDongHo\\Areas\\Admin\\Models\\LoginService.cs",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Models\\LoginService.cs",
+              "RelativeToolTip": "BanDongHo\\Areas\\Admin\\Models\\LoginService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-13T08:50:29.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DoanhThuService.cs",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Models\\DoanhThuService.cs",
+              "RelativeDocumentMoniker": "BanDongHo\\Areas\\Admin\\Models\\DoanhThuService.cs",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Models\\DoanhThuService.cs",
+              "RelativeToolTip": "BanDongHo\\Areas\\Admin\\Models\\DoanhThuService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-13T08:50:24.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AdminAreaRegistration.cs",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "RelativeDocumentMoniker": "BanDongHo\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "RelativeToolTip": "BanDongHo\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-13T08:50:22.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Views\\Login\\Login.cshtml",
+              "RelativeDocumentMoniker": "BanDongHo\\Areas\\Admin\\Views\\Login\\Login.cshtml",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Views\\Login\\Login.cshtml",
+              "RelativeToolTip": "BanDongHo\\Areas\\Admin\\Views\\Login\\Login.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwBMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-26T15:09:26.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ReportController.cs",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Controllers\\ReportController.cs",
+              "RelativeDocumentMoniker": "BanDongHo\\Areas\\Admin\\Controllers\\ReportController.cs",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Controllers\\ReportController.cs",
+              "RelativeToolTip": "BanDongHo\\Areas\\Admin\\Controllers\\ReportController.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T03:24:45.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "VoucherController.cs",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Controllers\\VoucherController.cs",
+              "RelativeDocumentMoniker": "BanDongHo\\Areas\\Admin\\Controllers\\VoucherController.cs",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Controllers\\VoucherController.cs",
+              "RelativeToolTip": "BanDongHo\\Areas\\Admin\\Controllers\\VoucherController.cs",
+              "ViewState": "AQIAAFoAAAAAAAAAAAAowHYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T03:24:36.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "BanDongHo\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "BanDongHo\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AQIAAJYAAAAAAAAAAAAswKwAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T03:19:39.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductViewModel.cs",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Models\\ProductViewModel.cs",
+              "RelativeDocumentMoniker": "BanDongHo\\Areas\\Admin\\Models\\ProductViewModel.cs",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Models\\ProductViewModel.cs",
+              "RelativeToolTip": "BanDongHo\\Areas\\Admin\\Models\\ProductViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T03:19:33.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Models\\ProductService.cs",
+              "RelativeDocumentMoniker": "BanDongHo\\Areas\\Admin\\Models\\ProductService.cs",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Areas\\Admin\\Models\\ProductService.cs",
+              "RelativeToolTip": "BanDongHo\\Areas\\Admin\\Models\\ProductService.cs",
+              "ViewState": "AQIAAEcAAAAAAAAAAAA7wG8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T03:19:15.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Views\\CusInfo\\Index.cshtml",
+              "RelativeDocumentMoniker": "BanDongHo\\Views\\CusInfo\\Index.cshtml",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Views\\CusInfo\\Index.cshtml",
+              "RelativeToolTip": "BanDongHo\\Views\\CusInfo\\Index.cshtml",
+              "ViewState": "AQIAAGYAAAAAAAAAAAAAAHIAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-24T15:32:10.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "BanDongHo\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "BanDongHo\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAF0AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-24T15:31:47.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Views\\CusInfo\\Success.cshtml",
+              "RelativeDocumentMoniker": "BanDongHo\\Views\\CusInfo\\Success.cshtml",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Views\\CusInfo\\Success.cshtml",
+              "RelativeToolTip": "BanDongHo\\Views\\CusInfo\\Success.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-24T15:18:47.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SuccessView.cshtml",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Views\\Cart\\SuccessView.cshtml",
+              "RelativeDocumentMoniker": "BanDongHo\\Views\\Cart\\SuccessView.cshtml",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Views\\Cart\\SuccessView.cshtml",
+              "RelativeToolTip": "BanDongHo\\Views\\Cart\\SuccessView.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-24T15:18:39.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "OrderHistory.cshtml",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Views\\OrderHistory\\OrderHistory.cshtml",
+              "RelativeDocumentMoniker": "BanDongHo\\Views\\OrderHistory\\OrderHistory.cshtml",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Views\\OrderHistory\\OrderHistory.cshtml",
+              "RelativeToolTip": "BanDongHo\\Views\\OrderHistory\\OrderHistory.cshtml",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAACMAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-24T09:48:08.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OrderHistoryController.cs",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Controllers\\OrderHistoryController.cs",
+              "RelativeDocumentMoniker": "BanDongHo\\Controllers\\OrderHistoryController.cs",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Controllers\\OrderHistoryController.cs",
+              "RelativeToolTip": "BanDongHo\\Controllers\\OrderHistoryController.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAB8AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T09:13:12.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "OrderHistoryService.cs",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Models\\Service\\OrderHistoryService.cs",
+              "RelativeDocumentMoniker": "BanDongHo\\Models\\Service\\OrderHistoryService.cs",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Models\\Service\\OrderHistoryService.cs",
+              "RelativeToolTip": "BanDongHo\\Models\\Service\\OrderHistoryService.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAuwCEAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T09:12:49.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "OrderHistoryViewModel.cs",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Models\\ViewModel\\OrderHistoryViewModel.cs",
+              "RelativeDocumentMoniker": "BanDongHo\\Models\\ViewModel\\OrderHistoryViewModel.cs",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Models\\ViewModel\\OrderHistoryViewModel.cs",
+              "RelativeToolTip": "BanDongHo\\Models\\ViewModel\\OrderHistoryViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T09:12:44.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PaypalConfiguration.cs",
+              "DocumentMoniker": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Models\\Models\\PaypalConfiguration.cs",
+              "RelativeDocumentMoniker": "BanDongHo\\Models\\Models\\PaypalConfiguration.cs",
+              "ToolTip": "D:\\CNPM\\CNPM\\CNPM\\BanDongHo\\Models\\Models\\PaypalConfiguration.cs",
+              "RelativeToolTip": "BanDongHo\\Models\\Models\\PaypalConfiguration.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T09:11:08.966Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

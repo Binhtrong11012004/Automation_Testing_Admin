@@ -1,0 +1,1483 @@
+D:\Project\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csprojResolveAssemblyReference.cache
+D:\Project\BanDongHosln\BanDongHo\bin\ApplicationInsights.config
+D:\Project\BanDongHosln\BanDongHo\bin\roslyn\csc.exe
+D:\Project\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Project\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Project\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Project\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Project\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Project\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Project\BanDongHosln\BanDongHo\bin\roslyn\System.Collections.Immutable.dll
+D:\Project\BanDongHosln\BanDongHo\bin\roslyn\System.Reflection.Metadata.dll
+D:\Project\BanDongHosln\BanDongHo\bin\roslyn\vbc.exe
+D:\Project\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe
+D:\Project\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe.config
+D:\Project\BanDongHosln\BanDongHo\bin\BanDongHo.dll.config
+D:\Project\BanDongHosln\BanDongHo\bin\BanDongHo.dll
+D:\Project\BanDongHosln\BanDongHo\bin\BanDongHo.pdb
+D:\Project\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.dll
+D:\Project\BanDongHosln\BanDongHo\bin\Microsoft.AI.Agent.Intercept.dll
+D:\Project\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.dll
+D:\Project\BanDongHosln\BanDongHo\bin\Microsoft.AI.PerfCounterCollector.dll
+D:\Project\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.dll
+D:\Project\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.dll
+D:\Project\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.dll
+D:\Project\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.dll
+D:\Project\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Project\BanDongHosln\BanDongHo\bin\Microsoft.Web.Infrastructure.dll
+D:\Project\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.dll
+D:\Project\BanDongHosln\BanDongHo\bin\System.Web.Helpers.dll
+D:\Project\BanDongHosln\BanDongHo\bin\System.Web.Mvc.dll
+D:\Project\BanDongHosln\BanDongHo\bin\System.Web.Optimization.dll
+D:\Project\BanDongHosln\BanDongHo\bin\System.Web.Razor.dll
+D:\Project\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.dll
+D:\Project\BanDongHosln\BanDongHo\bin\System.Web.WebPages.dll
+D:\Project\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.dll
+D:\Project\BanDongHosln\BanDongHo\bin\WebGrease.dll
+D:\Project\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.xml
+D:\Project\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.xml
+D:\Project\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.xml
+D:\Project\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.xml
+D:\Project\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.xml
+D:\Project\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Project\BanDongHosln\BanDongHo\bin\System.Web.Helpers.xml
+D:\Project\BanDongHosln\BanDongHo\bin\System.Web.Mvc.xml
+D:\Project\BanDongHosln\BanDongHo\bin\System.Web.Optimization.xml
+D:\Project\BanDongHosln\BanDongHo\bin\System.Web.Razor.xml
+D:\Project\BanDongHosln\BanDongHo\bin\System.Web.WebPages.xml
+D:\Project\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.xml
+D:\Project\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.xml
+D:\Project\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.pdb
+D:\Project\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.xml
+D:\Project\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.dll
+D:\Project\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.pdb
+D:\Project\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.dll
+D:\Project\BanDongHosln\BanDongHo\bin\EntityFramework.dll
+D:\Project\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.pdb
+D:\Project\BanDongHosln\BanDongHo\bin\EntityFramework.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\ApplicationInsights.config
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\csc.exe
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\System.Collections.Immutable.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\System.Reflection.Metadata.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\vbc.exe
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe.config
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BanDongHo.dll.config
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BanDongHo.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BanDongHo.pdb
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\EntityFramework.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.Agent.Intercept.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.PerfCounterCollector.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.Web.Infrastructure.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Helpers.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Mvc.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Optimization.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Razor.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\WebGrease.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.pdb
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\EntityFramework.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Helpers.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Mvc.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Optimization.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Razor.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.pdb
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csprojResolveAssemblyReference.cache
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.pdb
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\ApplicationInsights.config
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\roslyn\csc.exe
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\roslyn\System.Collections.Immutable.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\roslyn\System.Reflection.Metadata.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\roslyn\vbc.exe
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\roslyn\VBCSCompiler.exe
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\roslyn\VBCSCompiler.exe.config
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\BanDongHo.dll.config
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\BanDongHo.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\BanDongHo.pdb
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\Antlr3.Runtime.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\BanDongHo.Domain.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\EntityFramework.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\Microsoft.AI.Agent.Intercept.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\Microsoft.AI.DependencyCollector.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\Microsoft.AI.PerfCounterCollector.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\Microsoft.AI.Web.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\Microsoft.AI.WindowsServer.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\Microsoft.ApplicationInsights.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\Microsoft.Web.Infrastructure.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\Newtonsoft.Json.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\System.Web.Helpers.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\System.Web.Mvc.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\System.Web.Optimization.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\System.Web.Razor.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\System.Web.WebPages.Deployment.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\System.Web.WebPages.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\System.Web.WebPages.Razor.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\WebGrease.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\BanDongHo.Domain.pdb
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\EntityFramework.xml
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\Microsoft.AI.DependencyCollector.xml
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.xml
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\Microsoft.AI.Web.xml
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\Microsoft.AI.WindowsServer.xml
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\Microsoft.ApplicationInsights.xml
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\System.Web.Helpers.xml
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\System.Web.Mvc.xml
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\System.Web.Optimization.xml
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\System.Web.Razor.xml
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\System.Web.WebPages.xml
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\System.Web.WebPages.Deployment.xml
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\System.Web.WebPages.Razor.xml
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\Antlr3.Runtime.pdb
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\bin\Newtonsoft.Json.xml
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\obj\Debug\BanDongHo.csprojResolveAssemblyReference.cache
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\obj\Debug\BanDongHo.dll
+D:\Bin.UIT\visual studio 2015\backup BanDongHo\BanDongHo\obj\Debug\BanDongHo.pdb
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BotDetect.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BotDetect.Web.Mvc.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\ApplicationInsights.config
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\csc.exe
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\vbc.exe
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BanDongHo.dll.config
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BanDongHo.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BanDongHo.pdb
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BotDetect.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BotDetect.Web.Mvc.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\EntityFramework.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.Agent.Intercept.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.PerfCounterCollector.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Helpers.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Mvc.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Optimization.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Razor.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\WebGrease.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.pdb
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\EntityFramework.xml
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.xml
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.xml
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.xml
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.xml
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.xml
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Helpers.xml
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Mvc.xml
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Optimization.xml
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Razor.xml
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.xml
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.xml
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.xml
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.pdb
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.xml
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csprojResolveAssemblyReference.cache
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.dll
+C:\Users\ochutgio\Documents\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.pdb
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csprojResolveAssemblyReference.cache
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.pdb
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\ApplicationInsights.config
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\csc.exe
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\System.Collections.Immutable.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\System.Reflection.Metadata.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\vbc.exe
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe.config
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BanDongHo.dll.config
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BanDongHo.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BanDongHo.pdb
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BotDetect.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BotDetect.Web.Mvc.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\EntityFramework.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.Agent.Intercept.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.PerfCounterCollector.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.Web.Infrastructure.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Helpers.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Mvc.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Optimization.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Razor.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\WebGrease.dll
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.pdb
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\EntityFramework.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Helpers.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Mvc.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Optimization.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Razor.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.xml
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.pdb
+E:\User\HocTap\HK2-2017-2018\Net\Source\git2\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.xml
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\ApplicationInsights.config
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\csc.exe
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\System.Collections.Immutable.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\System.Reflection.Metadata.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\vbc.exe
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe.config
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BanDongHo.dll.config
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BanDongHo.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BanDongHo.pdb
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BotDetect.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BotDetect.Web.Mvc.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\EntityFramework.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.Agent.Intercept.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.PerfCounterCollector.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.Web.Infrastructure.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Helpers.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Mvc.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Optimization.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Razor.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\WebGrease.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.pdb
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\EntityFramework.xml
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.xml
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.xml
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.xml
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.xml
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.xml
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Helpers.xml
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Mvc.xml
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Optimization.xml
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.Razor.xml
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.xml
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.xml
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.xml
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.pdb
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.xml
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csprojResolveAssemblyReference.cache
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.dll
+D:\Bin.UIT\GitHub\ASP.NET-MVC\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.pdb
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\ApplicationInsights.config
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\csc.exe
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\System.Collections.Immutable.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\System.Reflection.Metadata.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\vbc.exe
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe.config
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.dll.config
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.pdb
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\BotDetect.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\BotDetect.Web.Mvc.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\EntityFramework.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Agent.Intercept.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.PerfCounterCollector.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.Web.Infrastructure.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Helpers.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Mvc.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Optimization.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Razor.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\WebGrease.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.pdb
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.dll.config
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\EntityFramework.xml
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.xml
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.xml
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.xml
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.xml
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.xml
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Helpers.xml
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Mvc.xml
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Optimization.xml
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Razor.xml
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.xml
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.xml
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.xml
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.pdb
+D:\BanDongHo\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.xml
+D:\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.AssemblyReference.cache
+D:\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.CoreCompileInputs.cache
+D:\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.CopyComplete
+D:\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.dll
+D:\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.pdb
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\ApplicationInsights.config
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\csc.exe
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\System.Collections.Immutable.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\System.Reflection.Metadata.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\vbc.exe
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe.config
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.dll.config
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.pdb
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BotDetect.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BotDetect.Web.Mvc.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\EntityFramework.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Agent.Intercept.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.PerfCounterCollector.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.Web.Infrastructure.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Helpers.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Mvc.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Optimization.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Razor.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\WebGrease.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.pdb
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.dll.config
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\EntityFramework.xml
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.xml
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.xml
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.xml
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.xml
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.xml
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Helpers.xml
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Mvc.xml
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Optimization.xml
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Razor.xml
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.xml
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.xml
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.xml
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.pdb
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.xml
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.AssemblyReference.cache
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.CoreCompileInputs.cache
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.CopyComplete
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.dll
+D:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.pdb
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\ApplicationInsights.config
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\csc.exe
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\vbc.exe
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.dll.config
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.pdb
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BotDetect.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BotDetect.Web.Mvc.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\EntityFramework.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Agent.Intercept.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.PerfCounterCollector.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Helpers.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Mvc.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Optimization.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Razor.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\WebGrease.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.pdb
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.dll.config
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\EntityFramework.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Helpers.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Mvc.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Optimization.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Razor.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.pdb
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.AssemblyReference.cache
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.CoreCompileInputs.cache
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.CopyComplete
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.pdb
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\ApplicationInsights.config
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\csc.exe
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\System.Collections.Immutable.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\System.Reflection.Metadata.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\vbc.exe
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe.config
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.dll.config
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.pdb
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BotDetect.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BotDetect.Web.Mvc.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\EntityFramework.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Agent.Intercept.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.PerfCounterCollector.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.Web.Infrastructure.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Helpers.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Mvc.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Optimization.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Razor.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.pdb
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.dll.config
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\EntityFramework.xml
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.xml
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.xml
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.xml
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.xml
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.xml
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Helpers.xml
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Mvc.xml
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Optimization.xml
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Razor.xml
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.xml
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.xml
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.xml
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.pdb
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.xml
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.AssemblyReference.cache
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.CoreCompileInputs.cache
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.CopyComplete
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.dll
+D:\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.pdb
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\ApplicationInsights.config
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\csc.exe
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\vbc.exe
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.dll.config
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.pdb
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BotDetect.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BotDetect.Web.Mvc.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\EntityFramework.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Agent.Intercept.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.PerfCounterCollector.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Helpers.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Mvc.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Optimization.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Razor.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.pdb
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.dll.config
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\EntityFramework.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Helpers.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Mvc.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Optimization.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Razor.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.pdb
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.xml
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.AssemblyReference.cache
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.CoreCompileInputs.cache
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.CopyComplete
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.dll
+C:\Users\trien\OneDrive\Desktop\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.pdb
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\ApplicationInsights.config
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\csc.exe
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\vbc.exe
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.dll.config
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.pdb
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BotDetect.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BotDetect.Web.Mvc.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\EntityFramework.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Agent.Intercept.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.PerfCounterCollector.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Helpers.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Mvc.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Optimization.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Razor.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.pdb
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.dll.config
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\EntityFramework.xml
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.xml
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.xml
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.xml
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.xml
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.xml
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Helpers.xml
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Mvc.xml
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Optimization.xml
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Razor.xml
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.xml
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.xml
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.xml
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.pdb
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.xml
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.AssemblyReference.cache
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.CoreCompileInputs.cache
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.CopyComplete
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.dll
+C:\Users\trien\OneDrive\Desktop\IELTS\BanDongHo1 (1)\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.pdb
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\ApplicationInsights.config
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\csc.exe
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\vbc.exe
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\System.Collections.Immutable.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\System.Reflection.Metadata.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe.config
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.dll.config
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.pdb
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BotDetect.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BotDetect.Web.Mvc.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\EntityFramework.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Agent.Intercept.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.PerfCounterCollector.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.Web.Infrastructure.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Helpers.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Mvc.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Optimization.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Razor.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.pdb
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.dll.config
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\EntityFramework.xml
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.xml
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.xml
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.xml
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.xml
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.xml
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Helpers.xml
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Mvc.xml
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Optimization.xml
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Razor.xml
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.xml
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.xml
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.xml
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.pdb
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.xml
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.AssemblyReference.cache
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.CoreCompileInputs.cache
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.CopyComplete
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.dll
+E:\BanDongHo1\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.pdb
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\ApplicationInsights.config
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\csc.exe
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\vbc.exe
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.dll.config
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.pdb
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\BotDetect.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\BotDetect.Web.Mvc.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\EntityFramework.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Agent.Intercept.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.PerfCounterCollector.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Helpers.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Mvc.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Optimization.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Razor.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.pdb
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\BanDongHo.Domain.dll.config
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\EntityFramework.xml
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.DependencyCollector.xml
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.xml
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.Web.xml
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.AI.WindowsServer.xml
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.ApplicationInsights.xml
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Helpers.xml
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Mvc.xml
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Optimization.xml
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.Razor.xml
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.xml
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Deployment.xml
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\System.Web.WebPages.Razor.xml
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\Antlr3.Runtime.pdb
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\bin\Newtonsoft.Json.xml
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.AssemblyReference.cache
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.CoreCompileInputs.cache
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.csproj.Up2Date
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.dll
+C:\Users\thien\OneDrive\Máy tính\BanDongHo-20240710T001733Z-001\BanDongHo\BanDongHosln\BanDongHo\obj\Debug\BanDongHo.pdb
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\ApplicationInsights.config
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\csc.exe
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\vbc.exe
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\VBCSCompiler.exe
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\BanDongHo.dll.config
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\BanDongHo.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\BanDongHo.pdb
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Antlr3.Runtime.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\BanDongHo.Domain.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\BotDetect.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\BotDetect.Web.Mvc.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\EntityFramework.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.Agent.Intercept.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.DependencyCollector.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.PerfCounterCollector.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.Web.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.WindowsServer.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.ApplicationInsights.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Newtonsoft.Json.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Helpers.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Mvc.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Optimization.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Razor.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.WebPages.Deployment.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.WebPages.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.WebPages.Razor.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\BanDongHo.Domain.pdb
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\BanDongHo.Domain.dll.config
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\EntityFramework.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.DependencyCollector.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.Web.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.WindowsServer.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.ApplicationInsights.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Helpers.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Mvc.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Optimization.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Razor.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.WebPages.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.WebPages.Deployment.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.WebPages.Razor.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Antlr3.Runtime.pdb
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Newtonsoft.Json.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\obj\Debug\BanDongHo.csproj.AssemblyReference.cache
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\obj\Debug\BanDongHo.csproj.CoreCompileInputs.cache
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\obj\Debug\BanDongHo.csproj.Up2Date
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\obj\Debug\BanDongHo.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\obj\Debug\BanDongHo.pdb
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\EntityFramework.SqlServer.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Antiforgery.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authentication.Abstractions.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authentication.Core.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authorization.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authorization.Policy.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Cors.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.DataProtection.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Html.Abstractions.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.Extensions.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.Features.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Localization.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Abstractions.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Core.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Cors.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Localization.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Razor.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Razor.Extensions.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.RazorPages.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Razor.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Razor.Runtime.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Routing.Abstractions.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Routing.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Session.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.WebUtilities.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeAnalysis.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.DotNet.PlatformAbstractions.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Configuration.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.DependencyModel.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.FileProviders.Composite.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Localization.Abstractions.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Localization.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.ObjectPool.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Options.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.PlatformAbstractions.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Primitives.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.WebEncoders.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Net.Http.Headers.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Win32.Registry.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Newtonsoft.Json.Bson.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Buffers.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Collections.Immutable.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.ComponentModel.Annotations.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Diagnostics.DiagnosticSource.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Drawing.Common.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Reflection.Metadata.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Security.AccessControl.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Security.Cryptography.Xml.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Security.Principal.Windows.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Text.Encoding.CodePages.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Text.Encodings.Web.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\EntityFramework.SqlServer.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Antiforgery.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authentication.Abstractions.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authentication.Core.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authorization.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authorization.Policy.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Cors.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Cryptography.Internal.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.DataProtection.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.DataProtection.Abstractions.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Diagnostics.Abstractions.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Hosting.Abstractions.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Html.Abstractions.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.Abstractions.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.Extensions.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.Features.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.JsonPatch.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Localization.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Abstractions.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.ApiExplorer.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Core.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Cors.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.DataAnnotations.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Formatters.Json.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Localization.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Razor.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Razor.Extensions.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.RazorPages.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.TagHelpers.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.ViewFeatures.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Razor.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Razor.Language.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Razor.Runtime.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.ResponseCaching.Abstractions.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Routing.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Routing.Abstractions.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Session.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.WebUtilities.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeAnalysis.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeAnalysis.CSharp.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeAnalysis.Razor.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Caching.Abstractions.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Caching.Memory.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Configuration.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Configuration.Binder.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.FileProviders.Abstractions.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.FileProviders.Composite.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.FileSystemGlobbing.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Hosting.Abstractions.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Localization.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Localization.Abstractions.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.ObjectPool.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Options.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.PlatformAbstractions.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Primitives.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.WebEncoders.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Net.Http.Headers.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\Newtonsoft.Json.Bson.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Buffers.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Collections.Immutable.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Diagnostics.DiagnosticSource.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Reflection.Metadata.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\System.Text.Encodings.Web.xml
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\PayPal.dll
+C:\Users\thien\OneDrive\Máy tính\CNPM\CNPM\CNPM\BanDongHo\bin\PayPal.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\ApplicationInsights.config
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\csc.exe
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\System.Collections.Immutable.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\System.Reflection.Metadata.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\vbc.exe
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\VBCSCompiler.exe
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\VBCSCompiler.exe.config
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\BanDongHo.dll.config
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\BanDongHo.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\BanDongHo.pdb
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Antlr3.Runtime.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\BanDongHo.Domain.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\BotDetect.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\BotDetect.Web.Mvc.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\EntityFramework.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\EntityFramework.SqlServer.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.Agent.Intercept.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.DependencyCollector.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.PerfCounterCollector.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.Web.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.WindowsServer.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.ApplicationInsights.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Antiforgery.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authentication.Abstractions.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authentication.Core.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authorization.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authorization.Policy.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Cors.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.DataProtection.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Hosting.Abstractions.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Html.Abstractions.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.Abstractions.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.Extensions.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.Features.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.JsonPatch.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Localization.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Abstractions.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Core.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Cors.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Localization.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Razor.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Razor.Extensions.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.RazorPages.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Razor.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Razor.Language.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Razor.Runtime.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Routing.Abstractions.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Routing.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Session.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.WebUtilities.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeAnalysis.CSharp.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeAnalysis.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeAnalysis.Razor.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.DotNet.PlatformAbstractions.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Caching.Abstractions.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Caching.Memory.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Configuration.Binder.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Configuration.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.DependencyInjection.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.DependencyModel.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.FileProviders.Composite.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Localization.Abstractions.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Localization.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Logging.Abstractions.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.ObjectPool.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Options.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.PlatformAbstractions.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Primitives.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.WebEncoders.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Net.Http.Headers.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Web.Infrastructure.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Win32.Registry.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Newtonsoft.Json.Bson.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Newtonsoft.Json.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\PayPal.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Buffers.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Collections.Immutable.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.ComponentModel.Annotations.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Diagnostics.DiagnosticSource.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Drawing.Common.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Reflection.Metadata.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Security.AccessControl.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Security.Cryptography.Xml.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Security.Principal.Windows.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Text.Encoding.CodePages.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Text.Encodings.Web.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Helpers.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Mvc.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Optimization.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Razor.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.WebPages.Deployment.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.WebPages.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.WebPages.Razor.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\BanDongHo.Domain.pdb
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\BanDongHo.Domain.dll.config
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\EntityFramework.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\EntityFramework.SqlServer.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.DependencyCollector.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.Web.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.WindowsServer.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.ApplicationInsights.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Antiforgery.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authentication.Abstractions.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authentication.Core.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authorization.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authorization.Policy.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Cors.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Cryptography.Internal.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.DataProtection.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.DataProtection.Abstractions.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Diagnostics.Abstractions.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Hosting.Abstractions.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Html.Abstractions.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.Abstractions.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.Extensions.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.Features.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.JsonPatch.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Localization.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Abstractions.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.ApiExplorer.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Core.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Cors.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.DataAnnotations.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Formatters.Json.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Localization.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Razor.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Razor.Extensions.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.RazorPages.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.TagHelpers.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.ViewFeatures.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Razor.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Razor.Language.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Razor.Runtime.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.ResponseCaching.Abstractions.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Routing.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Routing.Abstractions.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Session.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.WebUtilities.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeAnalysis.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeAnalysis.CSharp.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeAnalysis.Razor.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Caching.Abstractions.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Caching.Memory.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Configuration.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Configuration.Abstractions.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Configuration.Binder.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.DependencyInjection.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.FileProviders.Abstractions.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.FileProviders.Composite.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.FileSystemGlobbing.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Hosting.Abstractions.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Localization.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Localization.Abstractions.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Logging.Abstractions.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.ObjectPool.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Options.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.PlatformAbstractions.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Primitives.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.WebEncoders.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Net.Http.Headers.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Newtonsoft.Json.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Newtonsoft.Json.Bson.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\PayPal.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Buffers.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Collections.Immutable.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Diagnostics.DiagnosticSource.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Reflection.Metadata.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Text.Encodings.Web.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Helpers.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Mvc.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Optimization.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Razor.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.WebPages.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.WebPages.Deployment.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.WebPages.Razor.xml
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\bin\Antlr3.Runtime.pdb
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\obj\Debug\BanDongHo.csproj.AssemblyReference.cache
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\obj\Debug\BanDongHo.csproj.CoreCompileInputs.cache
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\obj\Debug\BanDongHo.csproj.Up2Date
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\obj\Debug\BanDongHo.dll
+D:\huflit\02\hk3\CNPM\CNPM\CNPM\BanDongHo\obj\Debug\BanDongHo.pdb
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\ApplicationInsights.config
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\csc.exe
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\System.Collections.Immutable.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\System.Reflection.Metadata.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\vbc.exe
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\VBCSCompiler.exe
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\roslyn\VBCSCompiler.exe.config
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\BanDongHo.dll.config
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\BanDongHo.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\BanDongHo.pdb
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Antlr3.Runtime.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\BanDongHo.Domain.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\BotDetect.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\BotDetect.Web.Mvc.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\EntityFramework.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\EntityFramework.SqlServer.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.Agent.Intercept.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.DependencyCollector.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.PerfCounterCollector.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.Web.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.WindowsServer.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.ApplicationInsights.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Antiforgery.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authentication.Abstractions.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authentication.Core.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authorization.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authorization.Policy.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Cors.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.DataProtection.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Hosting.Abstractions.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Html.Abstractions.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.Abstractions.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.Extensions.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.Features.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.JsonPatch.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Localization.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Abstractions.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Core.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Cors.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Localization.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Razor.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Razor.Extensions.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.RazorPages.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Razor.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Razor.Language.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Razor.Runtime.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Routing.Abstractions.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Routing.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Session.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.WebUtilities.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeAnalysis.CSharp.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeAnalysis.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeAnalysis.Razor.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.DotNet.PlatformAbstractions.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Caching.Abstractions.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Caching.Memory.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Configuration.Binder.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Configuration.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.DependencyInjection.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.DependencyModel.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.FileProviders.Composite.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Localization.Abstractions.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Localization.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Logging.Abstractions.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.ObjectPool.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Options.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.PlatformAbstractions.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Primitives.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.WebEncoders.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Net.Http.Headers.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Web.Infrastructure.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Win32.Registry.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Newtonsoft.Json.Bson.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Newtonsoft.Json.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\PayPal.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Buffers.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Collections.Immutable.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.ComponentModel.Annotations.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Diagnostics.DiagnosticSource.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Drawing.Common.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Reflection.Metadata.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Security.AccessControl.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Security.Cryptography.Xml.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Security.Principal.Windows.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Text.Encoding.CodePages.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Text.Encodings.Web.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Helpers.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Mvc.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Optimization.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Razor.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.WebPages.Deployment.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.WebPages.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.WebPages.Razor.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\BanDongHo.Domain.pdb
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\BanDongHo.Domain.dll.config
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\EntityFramework.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\EntityFramework.SqlServer.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.DependencyCollector.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.ServerTelemetryChannel.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.Web.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AI.WindowsServer.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.ApplicationInsights.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Antiforgery.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authentication.Abstractions.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authentication.Core.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authorization.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Authorization.Policy.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Cors.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Cryptography.Internal.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.DataProtection.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.DataProtection.Abstractions.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Diagnostics.Abstractions.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Hosting.Abstractions.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Html.Abstractions.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.Abstractions.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.Extensions.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Http.Features.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.JsonPatch.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Localization.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Abstractions.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.ApiExplorer.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Core.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Cors.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.DataAnnotations.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Formatters.Json.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Localization.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Razor.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.Razor.Extensions.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.RazorPages.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.TagHelpers.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Mvc.ViewFeatures.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Razor.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Razor.Language.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Razor.Runtime.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.ResponseCaching.Abstractions.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Routing.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Routing.Abstractions.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.Session.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.AspNetCore.WebUtilities.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeAnalysis.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeAnalysis.CSharp.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeAnalysis.Razor.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Caching.Abstractions.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Caching.Memory.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Configuration.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Configuration.Abstractions.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Configuration.Binder.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.DependencyInjection.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.FileProviders.Abstractions.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.FileProviders.Composite.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.FileSystemGlobbing.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Hosting.Abstractions.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Localization.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Localization.Abstractions.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Logging.Abstractions.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.ObjectPool.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Options.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.PlatformAbstractions.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.Primitives.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Extensions.WebEncoders.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Microsoft.Net.Http.Headers.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Newtonsoft.Json.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Newtonsoft.Json.Bson.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\PayPal.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Buffers.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Collections.Immutable.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Diagnostics.DiagnosticSource.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Reflection.Metadata.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Text.Encodings.Web.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Helpers.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Mvc.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Optimization.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.Razor.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.WebPages.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.WebPages.Deployment.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\System.Web.WebPages.Razor.xml
+D:\CNPM\CNPM\CNPM\BanDongHo\bin\Antlr3.Runtime.pdb
+D:\CNPM\CNPM\CNPM\BanDongHo\obj\Debug\BanDongHo.csproj.AssemblyReference.cache
+D:\CNPM\CNPM\CNPM\BanDongHo\obj\Debug\BanDongHo.csproj.CoreCompileInputs.cache
+D:\CNPM\CNPM\CNPM\BanDongHo\obj\Debug\BanDongHo.csproj.Up2Date
+D:\CNPM\CNPM\CNPM\BanDongHo\obj\Debug\BanDongHo.dll
+D:\CNPM\CNPM\CNPM\BanDongHo\obj\Debug\BanDongHo.pdb
